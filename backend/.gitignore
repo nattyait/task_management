@@ -1,0 +1,27 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore all environment files.
+/.env*
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore storage (local uploads).
+/storage/*
+!/storage/.keep
+
+# Ignore master key.
+/config/master.key
+/config/credentials/*.key
+
+# Ignore node_modules for any JS tooling.
+/node_modules
+
+# SQLite database files.
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal

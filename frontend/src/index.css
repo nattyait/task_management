@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --ktb-blue: #0066CC;
+  --ktb-blue-light: #4DA6FF;
+  --ktb-sky: #E8F4FF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Sarabun', 'Noto Sans Thai', system-ui, sans-serif;
+  background: #F0F7FF;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
